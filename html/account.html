@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MARO | Account</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/account.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html">MARO</a></div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="account.html" class="active">Account</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="account-section">
+        <div class="account-box">
+            <h2>Welcome Back</h2>
+            <p>Login to your account</p>
+            
+            <form id="loginForm">
+                <div class="input-box">
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                
+                <div class="input-box">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                
+                <button type="submit" class="account-btn">Login</button>
+            </form>
+            
+            <span class="switch-text">
+                Don't have an account? <a href="#" style="color: #b98c5d;">Create one</a>
+            </span>
+        </div>
+    </section> 
+</body>
+</html>
